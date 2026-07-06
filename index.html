@@ -6,7 +6,6 @@
   <meta name="description" content="Saurabh Kumar — Software Developer at Chetu Inc. Ruby on Rails, Python, Java. Portfolio & projects." />
   <title>Saurabh Kumar — Software Developer</title>
 
-  <!-- Fonts: Syne (display) + DM Sans (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
@@ -15,13 +14,15 @@
 </head>
 <body>
 
-  <!-- Mesh background -->
   <div class="mesh"><span></span><span></span><span></span></div>
 
-  <!-- ── NAV ─────────────────────────────────────────────── -->
   <header>
     <nav>
-      <a class="nav-logo" href="#hero">SK<span>.</span></a>
+      <a href="#" class="nav-logo">
+        <img src="assets/saurabh_img.png" alt="Saurabh Kumar">
+        <span>Saurabh Kumar</span>
+      </a>
+
       <ul id="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
@@ -34,74 +35,56 @@
     </nav>
   </header>
 
-  <!-- ── HERO ────────────────────────────────────────────── -->
   <section id="hero">
-    <div class="hero-left reveal">
-      <div class="hero-tag">
-        <span class="dot"></span>
-        Available for opportunities
+    <div class="hero-bg-text">Developer</div>
+    <div class="hero-bg-text hero-bg-name">Saurabh</div>
+
+    <div class="hero-main-row">
+      <div class="hero-left-content reveal">
+        <p class="hero-desc">
+          I build production-grade Ruby on Rails applications — from REST API integrations and background job pipelines to reactive Hotwire UIs — that ship fast and scale reliably..
+        </p>
       </div>
-      <h1>Saurabh<br><span class="name-accent">Kumar</span></h1>
-      <p class="typing-line"><span class="typed"></span><span class="cursor-blink"></span></p>
-      <div class="hero-location">
-        <i class="fas fa-map-marker-alt"></i>
-        Noida, India &nbsp;·&nbsp;
-        <i class="fas fa-building"></i>
-        &nbsp;Chetu Inc.
+
+      <div class="hero-center-portrait reveal" style="transition-delay: 0.2s">
+        <div class="portrait-interaction-wrapper">
+          <div class="portrait-ambient-glow glow-blue"></div>
+          <div class="portrait-ambient-glow glow-orange"></div>
+          
+          <img src="assets/saurabh_img.png" alt="Saurabh Kumar" class="interactive-portrait-mask" />
+        </div>
       </div>
-      <p class="hero-desc">
-        A <strong>Software Developer</strong> with hands-on experience building full-stack web applications using
-        <strong>Ruby on Rails 8</strong>, REST APIs, and relational databases.
-        Passionate about clean architecture, third-party integrations, and shipping real products.
-      </p>
-      <div class="hero-btns">
-        <a href="#projects" class="btn-primary"><i class="fas fa-code"></i> View Projects</a>
-        <a href="#contact" class="btn-ghost"><i class="fas fa-paper-plane"></i> Contact Me</a>
-        <a href="resume.pdf" target="_blank" class="btn-ghost"><i class="fas fa-file-alt"></i> Resume</a>
-      </div>
-      <div class="hero-socials">
-        <a href="https://github.com/Saurabhkr001" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/saurabh-kumar-401b42212/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-        <a href="mailto:saurabhskp1000@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+
+      <div class="hero-right-cta reveal" style="transition-delay: 0.2s">
+        <a href="#contact" class="btn-glow-cta">Let's connect</a>
       </div>
     </div>
-    <div class="hero-right reveal" style="transition-delay:0.15s">
-      <div class="profile-card">
-        <div class="profile-img-wrap">
-          <!-- Replace with your actual image: <img src="images/profile.jpg" alt="Saurabh Kumar"> -->
-          <span class="initials-fallback">SK</span>
-        </div>
-        <div class="badge-float top-right">
-          <i class="fas fa-gem"></i> Pull Shark 🦈
-        </div>
-        <div class="badge-float bot-left">
-          <i class="fab fa-github"></i> 7 Repos
-        </div>
-      </div>
+
+    <div class="hero-bottom-capsules reveal" style="transition-delay: 0.3s">
+      <div class="capsule-item">💎 Ruby on Rails</div>
+      <div class="capsule-item"><i class="fas fa-server"></i> RESTful APIs</div>
+      <div class="capsule-item"><i class="fab fa-docker"></i> Containerisation</div>
+      <div class="capsule-item"><i class="fas fa-bolt"></i> Background Processing</div>
+      <div class="capsule-item"><i class="fas fa-code-branch"></i>Development</div>
+      <div class="capsule-item"><i class="fas fa-database"></i> Database Architecture</div>
     </div>
   </section>
 
-  <!-- ── ABOUT ────────────────────────────────────────────── -->
   <section id="about">
     <div class="container">
       <div class="section-header reveal">
         <p class="section-label">Background</p>
         <h2 class="section-title">About <span>Me</span></h2>
       </div>
-      <div class="about-grid">
-        <div class="about-text reveal">
+      
+      <div class="about-grid-enhanced">
+        <div class="about-bio-card bento-card reveal">
           <p>
-            I'm a <strong>Computer Science graduate from NIMS University, Jaipur</strong>, currently working as a Software Developer at <strong>Chetu Inc., Noida</strong>. I build full-stack web applications with a focus on clean, maintainable code and practical problem-solving.
-          </p>
-          <p>
-            My primary stack is <strong>Ruby on Rails 8</strong> — including real-world API integrations (Twilio, OpenWeather), background job processing with Sidekiq, Docker-based deployments, and database design with ActiveRecord.
+            I'm a <strong>Computer Science graduate from NIMS University, Jaipur</strong>, currently working as a Software Developer at <strong>Chetu Inc., Noida</strong>. I focus on deploying applications that emphasize architectural durability, optimization, and streamlined third-party systems integration.
           </p>
           <div class="highlight-box">
             "Dream Big, start small, but most of all, START."
           </div>
-          <p>
-            I enjoy bridging theory and practice — from DSA notebooks to production Rails apps. I'm actively looking to grow into backend engineering and open-source contributions.
-          </p>
           <div class="currently-at">
             <div class="co-icon"><i class="fas fa-building"></i></div>
             <div class="co-info">
@@ -111,44 +94,48 @@
             </div>
           </div>
         </div>
-        <div class="skills-panel reveal" style="transition-delay:0.1s">
-          <h3>Technical Skills</h3>
-          <div class="skill-group">
-            <div class="skill-group-label">Backend & Frameworks</div>
+
+        <div class="bento-skills-grid reveal" style="transition-delay:0.1s">
+          <div class="bento-card core-backend">
+            <div class="bento-header">
+              <span class="bento-icon">💎</span>
+              <h4>Core Frameworks & Architecture</h4>
+            </div>
             <div class="skill-chips">
-              <span class="chip"><span class="chip-icon">💎</span> Ruby on Rails 8</span>
-              <span class="chip"><span class="chip-icon">🐍</span> Python</span>
-              <span class="chip"><span class="chip-icon">☕</span> Java</span>
-              <span class="chip"><span class="chip-icon">🔵</span> C</span>
+              <span class="chip">Ruby on Rails</span>
+              <span class="chip">Python</span>
+              <span class="chip">Django</span>
+              <span class="chip">Ruby</span>
+              
+              <span class="chip">SQL</span>
             </div>
           </div>
-          <div class="skill-group">
-            <div class="skill-group-label">Databases & APIs</div>
-            <div class="skill-chips">
-              <span class="chip">SQL / ActiveRecord</span>
-              <span class="chip">REST APIs</span>
-              <span class="chip">OpenWeather API</span>
-              <span class="chip">Twilio API</span>
-              <span class="chip">JSON</span>
+
+          <div class="bento-card infrastructure">
+            <div class="bento-header">
+              <span class="bento-icon">🐳</span>
+              <h4>Tools & Infrastructure</h4>
             </div>
-          </div>
-          <div class="skill-group">
-            <div class="skill-group-label">Tools & Infrastructure</div>
             <div class="skill-chips">
-              <span class="chip"><span class="chip-icon">🐳</span> Docker</span>
+              <span class="chip">Git/Github</span>
+              <span class="chip">Kamal Deployment</span>
+              <span class="chip">Heroku Deployment</span>
               <span class="chip">Sidekiq / Redis</span>
-              <span class="chip">Git / GitHub</span>
-              <span class="chip">RSpec</span>
-              <span class="chip">Kamal</span>
+              <span class="chip">RSpec Testing</span>
             </div>
           </div>
-          <div class="skill-group">
-            <div class="skill-group-label">Frontend & Others</div>
+
+          <div class="bento-card integrations">
+            <div class="bento-header">
+              <span class="bento-icon">⚡</span>
+              <h4>APIs & UI Pipelines</h4>
+            </div>
             <div class="skill-chips">
-              <span class="chip">HTML / CSS / JS</span>
-              <span class="chip">ERB Views</span>
-              <span class="chip">Data Structures</span>
-              <span class="chip">Jupyter Notebook</span>
+              <span class="chip">RESTful Web APIs</span>
+              <span class="chip">Twilio Gateway</span>
+              <span class="chip">Stripe Payment Gateway</span>
+              <span class="chip">OpenWeather Sync</span>
+              <span class="chip">Hotwire / Turbo</span>
             </div>
           </div>
         </div>
@@ -156,7 +143,6 @@
     </div>
   </section>
 
-  <!-- ── PROJECTS ─────────────────────────────────────────── -->
   <section id="projects">
     <div class="container">
       <div class="section-header reveal">
@@ -165,27 +151,25 @@
       </div>
 
       <div class="projects-filter reveal">
-        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn active" data-filter="all">All Ecosystems</button>
         <button class="filter-btn" data-filter="rails">Ruby on Rails</button>
         <button class="filter-btn" data-filter="python">Python</button>
         <button class="filter-btn" data-filter="java">Java</button>
       </div>
 
       <div class="projects-grid">
-
-        <!-- FEATURED -->
         <div class="project-card featured reveal" data-cat="rails">
           <div class="project-header">
             <div class="project-icon"><i class="fas fa-book-open"></i></div>
             <span class="project-featured-tag">⭐ Featured</span>
           </div>
           <h3>Bookify — Rails Bookstore App</h3>
-          <p>A full-stack bookstore application built with Ruby on Rails 8. Features full CRUD for books, background job processing with Sidekiq/Redis, Active Storage for file uploads, Docker containerisation, and a complete test suite with RSpec and Rails system tests. Deployed via Kamal.</p>
+          <p>A complete bookstore application built with Ruby on Rails. Features background processing via Sidekiq/Redis, Active Storage for cloud files, multi-container Docker compilation, and high-coverage automated testing using RSpec.</p>
           <div class="tech-tags">
-            <span class="tech-tag rails">Ruby on Rails 8</span>
+            <span class="tech-tag rails">Ruby on Rails</span>
             <span class="tech-tag ruby">Ruby</span>
             <span class="tech-tag sql">SQL</span>
-            <span class="tech-tag docker">Docker</span>
+            <span class="tech-tag docker">Payment Gateway</span>
             <span class="tech-tag api">Sidekiq</span>
           </div>
           <a href="https://github.com/Saurabhkr001/Bookify-Rails" target="_blank" class="project-link">
@@ -193,30 +177,28 @@
           </a>
         </div>
 
-        <!-- WEATHER API -->
         <div class="project-card reveal" data-cat="rails" style="transition-delay:0.05s">
           <div class="project-header">
             <div class="project-icon"><i class="fas fa-cloud-sun"></i></div>
           </div>
           <h3>Weather API Integration</h3>
-          <p>Single-page Rails 8 app that integrates the OpenWeather REST API to fetch and display real-time weather by city. Secure API key handling via environment variables, JSON parsing, ERB views.</p>
+          <p>Single-page Rails 8 app that securely queries the OpenWeather REST framework. Employs environment-variable token management, automated JSON data ingestion parsing, and clean ERB views layout styling.</p>
           <div class="tech-tags">
             <span class="tech-tag rails">Ruby on Rails 8</span>
             <span class="tech-tag api">OpenWeather API</span>
-            <span class="tech-tag docker">Docker</span>
+            <span class="tech-tag docker">Hotwire</span>
           </div>
           <a href="https://github.com/Saurabhkr001/Weather-API-Integration" target="_blank" class="project-link">
             <i class="fab fa-github"></i> View on GitHub <i class="fas fa-arrow-right"></i>
           </a>
         </div>
 
-        <!-- TWILIO -->
         <div class="project-card reveal" data-cat="rails" style="transition-delay:0.1s">
           <div class="project-header">
             <div class="project-icon"><i class="fas fa-sms"></i></div>
           </div>
           <h3>Twilio SMS Integration</h3>
-          <p>Integration of the Twilio API into a Rails 8 application for SMS notifications. Demonstrates third-party API lifecycle management, environment-variable-based credential security, and clean controller design.</p>
+          <p>Integration of the Twilio API network into a Rails 8 platform for dispatching notifications. Focuses on lifecycle safety configurations, credential encryption control, and modular controller architectures.</p>
           <div class="tech-tags">
             <span class="tech-tag rails">Ruby on Rails 8</span>
             <span class="tech-tag api">Twilio API</span>
@@ -227,33 +209,29 @@
           </a>
         </div>
 
-        <!-- ARTIST STUDIO -->
         <div class="project-card reveal" data-cat="rails" style="transition-delay:0.15s">
           <div class="project-header">
             <div class="project-icon"><i class="fas fa-palette"></i></div>
           </div>
           <h3>Artist Studio</h3>
-          <p>A premium digital art studio platform combining a private artwork management dashboard with a public-facing gallery portfolio. Inspired by modern museum experiences — minimalist, content-first, and fully responsive. Built with Hotwire (Turbo + Stimulus) for reactive UI without heavy JavaScript.</p>
+          <p>Minimalist collection platform using Hotwire (Turbo and Stimulus) components to stream reactive layout responses without heavy JavaScript overhead payloads. Deployed cleanly with SQLite and Kamal stacks.</p>
           <div class="tech-tags">
             <span class="tech-tag rails">Ruby on Rails 8</span>
             <span class="tech-tag api">Hotwire / Turbo</span>
             <span class="tech-tag ruby">Stimulus</span>
-            <span class="tech-tag docker">Tailwind CSS v4</span>
-            <span class="tech-tag sql">SQLite</span>
-            <span class="tech-tag docker">Kamal</span>
+            <span class="tech-tag docker">Tailwind CSS</span>
           </div>
           <a href="https://github.com/Saurabhkr001/Artist-Studio" target="_blank" class="project-link">
             <i class="fab fa-github"></i> View on GitHub <i class="fas fa-arrow-right"></i>
           </a>
         </div>
 
-        <!-- TIC-TAC-TOE -->
         <div class="project-card reveal" data-cat="python" style="transition-delay:0.2s">
           <div class="project-header">
             <div class="project-icon"><i class="fas fa-gamepad"></i></div>
           </div>
           <h3>Tic-Tac-Toe (Pygame)</h3>
-          <p>A 2-player graphical Tic-Tac-Toe game built with Python and the Pygame library. Demonstrates event-driven programming, game loop architecture, and modular function design.</p>
+          <p>Event-driven graphical 2-player game interface structured using Python and Pygame coordinates logic. Builds robust control architecture mapping around real-time application processing updates loop.</p>
           <div class="tech-tags">
             <span class="tech-tag python">Python</span>
             <span class="tech-tag api">Pygame</span>
@@ -263,13 +241,12 @@
           </a>
         </div>
 
-        <!-- FOREX -->
         <div class="project-card reveal" data-cat="java" style="transition-delay:0.25s">
           <div class="project-header">
             <div class="project-icon"><i class="fas fa-exchange-alt"></i></div>
           </div>
           <h3>Forex Currency Converter</h3>
-          <p>A Java-based currency converter using Java frameworks. Accepts user input in any supported currency and converts to the desired output with real-time rate logic.</p>
+          <p>Object-oriented Java logic application calculating matrix conversion rates dynamically from safe structural math formulas based on dynamic numerical user selection fields input control.</p>
           <div class="tech-tags">
             <span class="tech-tag java">Java</span>
           </div>
@@ -277,18 +254,17 @@
             <i class="fab fa-github"></i> View on GitHub <i class="fas fa-arrow-right"></i>
           </a>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ── EXPERIENCE TIMELINE ───────────────────────────────── -->
   <section id="experience">
     <div class="container">
       <div class="section-header reveal">
         <p class="section-label">Career</p>
         <h2 class="section-title">Work <span>Experience</span></h2>
       </div>
+      
       <div class="timeline">
         <div class="timeline-item reveal">
           <div class="timeline-dot"></div>
@@ -299,14 +275,14 @@
             </div>
             <div class="timeline-company"><strong>Chetu Inc.</strong> · Noida, India</div>
             <ul class="timeline-points">
-              <li>Building and maintaining full-stack web applications using <strong>Ruby on Rails 8</strong></li>
-              <li>Integrating third-party APIs including Twilio (SMS) and OpenWeather (weather data)</li>
-              <li>Containerising applications with <strong>Docker</strong> and managing deployments via Kamal</li>
-              <li>Implementing background job processing with <strong>Sidekiq & Redis</strong></li>
-              <li>Writing unit and integration tests with RSpec and Rails system tests</li>
+              <li>Engineered full-stack features utilizing <strong>Ruby on Rails</strong> infrastructure blocks.</li>
+              <li>Successfully implemented Twilio Gateway interfaces and OpenWeather parsing controllers.</li>
+              <li>Containerised infrastructure files inside <strong>Docker</strong> nodes deployed using Kamal configs.</li>
+              <li>Constructed heavy background pipeline tasks passing jobs to asynchronous Sidekiq/Redis layers.</li>
             </ul>
           </div>
         </div>
+
         <div class="timeline-item reveal" style="transition-delay:0.1s">
           <div class="timeline-dot"></div>
           <div class="timeline-card">
@@ -316,8 +292,8 @@
             </div>
             <div class="timeline-company"><strong>NIMS University</strong> · Jaipur, Rajasthan</div>
             <ul class="timeline-points">
-              <li>Studied Data Structures, Algorithms, Databases, and Software Engineering</li>
-              <li>Built projects in Ruby, Python, Java and SQL during academic coursework</li>
+              <li>Mastered core Data Structures, Algorithmic patterns parsing, and Database normalization methods.</li>
+              <li>Built structural coursework programs in Ruby, Python, Java environments and raw relational SQL.</li>
             </ul>
           </div>
         </div>
@@ -325,70 +301,64 @@
     </div>
   </section>
 
-  <!-- ── CONTACT ───────────────────────────────────────────── -->
   <section id="contact">
     <div class="container">
       <div class="section-header reveal">
         <p class="section-label">Get In Touch</p>
         <h2 class="section-title">Let's <span>Connect</span></h2>
       </div>
+      
       <div class="contact-wrap">
         <div class="contact-left reveal">
-          <h3>Open to new opportunities</h3>
-          <p>Whether it's a full-time role, freelance project, or just a conversation about tech — my inbox is open. I'll get back within 24 hours.</p>
+          <h3>Open to engineering roles</h3>
+          <p>Whether it's an architectural code opportunity, open-source consultation, or general full-stack engineering query, my response loop operates within 24 hours.</p>
           <div class="contact-links">
             <a href="mailto:saurabhskp1000@gmail.com" class="contact-link">
               <div class="link-icon"><i class="fas fa-envelope"></i></div>
-              <div class="link-meta">
-                <div class="link-label">Email</div>
+              <div class="contact-meta">
+                <div class="link-label">Email Address</div>
                 <div class="link-val">saurabhskp1000@gmail.com</div>
               </div>
             </a>
             <a href="https://www.linkedin.com/in/saurabh-kumar-401b42212/" target="_blank" class="contact-link">
               <div class="link-icon"><i class="fab fa-linkedin-in"></i></div>
-              <div class="link-meta">
-                <div class="link-label">LinkedIn</div>
+              <div class="contact-meta">
+                <div class="link-label">LinkedIn Connect</div>
                 <div class="link-val">saurabh-kumar-401b42212</div>
               </div>
             </a>
             <a href="https://github.com/Saurabhkr001" target="_blank" class="contact-link">
               <div class="link-icon"><i class="fab fa-github"></i></div>
-              <div class="link-meta">
-                <div class="link-label">GitHub</div>
-                <div class="link-val">Saurabhkr001 · 7 repositories</div>
-              </div>
-            </a>
-            <a href="https://www.instagram.com/saurabh_kr001" target="_blank" class="contact-link">
-              <div class="link-icon"><i class="fab fa-instagram"></i></div>
-              <div class="link-meta">
-                <div class="link-label">Instagram</div>
-                <div class="link-val">@saurabh_kr001</div>
+              <div class="contact-meta">
+                <div class="link-label">GitHub Pipeline</div>
+                <div class="link-val">github.com/Saurabhkr001</div>
               </div>
             </a>
           </div>
         </div>
+
         <div class="reveal" style="transition-delay:0.1s">
           <form id="contact-form" class="contact-form">
             <div class="form-row">
               <div class="form-field">
-                <label for="name">Name</label>
+                <label for="name">Identifier Name</label>
                 <input id="name" type="text" placeholder="Your name" required />
               </div>
               <div class="form-field">
-                <label for="email">Email</label>
+                <label for="email">Return Email</label>
                 <input id="email" type="email" placeholder="your@email.com" required />
               </div>
             </div>
             <div class="form-field">
-              <label for="subject">Subject</label>
+              <label for="subject">Message Header</label>
               <input id="subject" type="text" placeholder="What's this about?" />
             </div>
             <div class="form-field">
-              <label for="message">Message</label>
-              <textarea id="message" rows="5" placeholder="Tell me about the opportunity or project..." required></textarea>
+              <label for="message">Payload Details</label>
+              <textarea id="message" rows="5" placeholder="Tell me about the engineering request or project..." required></textarea>
             </div>
             <button type="submit" class="btn-primary" style="border:none;cursor:pointer;font-family:var(--font-body);">
-              <i class="fas fa-paper-plane"></i> Send Message
+              <i class="fas fa-paper-plane"></i> Dispatch Message
             </button>
             <p id="form-msg"></p>
           </form>
@@ -397,16 +367,11 @@
     </div>
   </section>
 
-  <!-- ── FOOTER ────────────────────────────────────────────── -->
   <footer>
-    <p>Designed & built by <strong>Saurabh Kumar</strong> · &copy; 2025 · Noida, India</p>
-    <p style="margin-top:6px;font-size:0.82rem">
-      <a href="https://github.com/Saurabhkr001" target="_blank" style="color:var(--accent);text-decoration:none;">GitHub</a>
-      &nbsp;·&nbsp;
-      <a href="https://www.linkedin.com/in/saurabh-kumar-401b42212/" target="_blank" style="color:var(--accent);text-decoration:none;">LinkedIn</a>
-    </p>
+    <p>Designed & built by <strong>Saurabh Kumar</strong> · &copy; 2026 · Noida, India</p>
   </footer>
 
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.36/dist/lenis.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
